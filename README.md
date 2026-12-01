@@ -16,9 +16,7 @@ This repository starts from the reviewed source snapshot; earlier development hi
 
 ## Graphical abstract
 
-[![Argus graphical abstract: benchmark evaluation in enzyme kinetics, covering protocol auditability, scientific dependencies, evaluation reliability, and condition-controlled construction.](docs/figures/graphical_abstract.png)](docs/figures/graphical_abstract.pdf)
-
-[Download the graphical abstract (PDF)](docs/figures/graphical_abstract.pdf).
+![Argus graphical abstract: benchmark evaluation in enzyme kinetics, covering protocol auditability, scientific dependencies, evaluation reliability, and condition-controlled construction.](docs/figures/graphical_abstract.png)
 
 ## Quick start
 
