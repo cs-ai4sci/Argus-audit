@@ -36,16 +36,21 @@ attribution unless public author details are explicitly approved.
 ## Link GitHub and Zenodo
 
 The repository URL is recorded in the README and the `repository-code` field in
-`CITATION.cff`. Use the same URL in the Zenodo software record and source-archive README.
+`CITATION.cff`. Use the same URL in the unified Zenodo record and archive README.
 
 Archive the exact submitted source/test-data revision, recording its commit in the
 archive's release metadata. Subsequent development can continue on GitHub; archive
 important later releases as new Zenodo versions.
 
-The software DOI `10.5281/zenodo.24685179` is reserved and recorded in `CITATION.cff`.
-The companion-data DOI `10.5281/zenodo.24704953` is separately reserved. Both Zenodo
-records remain drafts until explicitly published; a reserved DOI does not establish
-public archive availability. Verify record and file access after publication.
+The shared archive DOI `10.5281/zenodo.24685179` was reserved at preparation and is
+recorded in `CITATION.cff`. Use the single Zenodo record for `Argus-source-code.zip`,
+`Argus-paper-data.zip`, and a unified `README.md`. The record's resource type is
+Software, reflecting the framework; its description and file-level notices state
+the selected-data scope and applicable licenses. Do not create a self-referential
+software/data relation within the combined record.
+
+A DOI reservation does not establish public archive availability. Check the
+record for current status, and verify record and file access after publication.
 
 Complete experimental datasets, stored predictions, figure PDFs, and model assets
 are separate from this source package. Their publication and redistribution

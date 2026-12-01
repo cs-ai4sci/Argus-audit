@@ -74,13 +74,15 @@ python run_audit.py --help
 
 The source package includes the synthetic example; **complete experimental datasets, archived
 predictions, figure PDFs, pretrained encoders and model checkpoints are not bundled here**.
-The companion `Argus-paper-data.zip` has a separate reserved data DOI:
-[10.5281/zenodo.24704953](https://doi.org/10.5281/zenodo.24704953). Its
-[Zenodo record page](https://zenodo.org/records/24704953) becomes publicly accessible
-on publication; consult that page for current publication status and file access.
-A reserved DOI alone does not establish publication or a verified download.
-The distinct reserved software DOI is
-[10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179).
+The fixed source snapshot and selected companion `Argus-paper-data.zip` share one
+Zenodo record: [10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179).
+The record contains `Argus-source-code.zip`, `Argus-paper-data.zip`, and a unified
+`README.md`; the source and data remain separate files within that one record.
+This DOI was reserved at package preparation. Consult the
+[record page](https://zenodo.org/records/24685179) for current publication status
+and access. After publication, the data ZIP is available from its
+[file URL](https://zenodo.org/records/24685179/files/Argus-paper-data.zip?download=1).
+A reserved DOI or planned file URL alone does not establish a verified public download.
 
 Start with the [figure-to-data checklist](docs/figures_and_data.md) for each main and
 supplementary figure, and the [data access guide](docs/data_access.md) for recorded upstream
@@ -121,10 +123,11 @@ The earlier synthetic example completed in an existing local environment; see
 
 ## Citation, privacy and licensing
 
-[CITATION.cff](CITATION.cff) retains anonymous attribution and records the existing repository
-URL and the reserved software DOI **10.5281/zenodo.24685179**. The DOI is reserved for
-the Zenodo draft and does not establish public availability. [ANONYMIZATION.md](ANONYMIZATION.md) documents privacy
-transformations and the meaning of checksums for the transformed copies.
+[CITATION.cff](CITATION.cff) retains anonymous attribution and records the maintained
+repository URL and shared archive DOI **10.5281/zenodo.24685179**. Cite the exact
+version used and check the Zenodo record for its current publication status.
+[ANONYMIZATION.md](ANONYMIZATION.md) documents privacy transformations and the
+meaning of checksums for the transformed copies.
 
 The approved original-software license is [GPL-3.0-only](LICENSE). Original prose,
 figures, and aggregate results use [CC-BY-4.0](LICENSE-DOCUMENTATION.md). Existing

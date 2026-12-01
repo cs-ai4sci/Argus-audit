@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the software title and exact version used. This anonymous edition has reserved DOI 10.5281/zenodo.24685179; the Zenodo record is not yet published."
+message: "Cite the software title and exact version used. Source code and selected paper data share archive DOI 10.5281/zenodo.24685179, reserved at package preparation; check the Zenodo record for current publication status."
 type: software
 title: "Argus: An Evidence-Grounded Framework for Auditing Enzyme Kinetic Parameter Prediction Benchmarks"
 version: "1.0.0.dev0"

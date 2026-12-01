@@ -3,16 +3,16 @@
 The [Argus source repository](https://github.com/cs-ai4sci/Argus-audit)
 includes code, documentation, and a synthetic test fixture.
 It does not include the experimental archive, final figure PDFs, raw benchmark
-tables, model weights, or full training resources. The selected companion
-archive, `Argus-paper-data.zip`, has reserved data DOI
-[10.5281/zenodo.24704953](https://doi.org/10.5281/zenodo.24704953) and
-[Zenodo record page](https://zenodo.org/records/24704953). The record page becomes
-publicly accessible on publication; consult it for current publication status
-and file access. A reserved DOI is not proof of a published or verified download.
-
-The distinct reserved software DOI is
-[10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179). It identifies
-the software record, not the data archive. Draft access requires authorization.
+tables, model weights, or full training resources. The fixed source snapshot and
+selected companion archive `Argus-paper-data.zip` share the Zenodo record
+[10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179).
+It contains separate `Argus-source-code.zip`, `Argus-paper-data.zip`, and unified
+`README.md` files. The DOI was reserved at package preparation. Consult the
+[record page](https://zenodo.org/records/24685179) for current publication status
+and file access. The data package's
+[file URL](https://zenodo.org/records/24685179/files/Argus-paper-data.zip?download=1)
+becomes public after publication. A reserved DOI or planned download URL is not
+proof of public availability; draft access requires authorization.
 
 The source package's data catalogs identify what the selected archive contains
 and what it deliberately excludes. They do not make those artifacts available
@@ -66,7 +66,7 @@ are conceptual and require no experimental dataset. See the
    Preserve upstream attribution and check that source's terms. Do not replace
    a historical snapshot with current repository HEAD and assume equivalence.
 3. For an Argus result or transformed input, the upstream dataset URL is context
-   only. Use the [Argus data record](https://zenodo.org/records/24704953) to check
+   only. Use the [unified Argus record](https://zenodo.org/records/24685179) to check
    publication status and obtain `Argus-paper-data.zip` when published. This
    reserved record link becomes publicly accessible on publication; it does not
    assert that an artifact download has already been verified. A separately
@@ -119,8 +119,8 @@ for absence and registration in `EXCLUDED_ASSETS.csv`.
 | `path_validation` | Presence and hash check, registered exclusion check, or conceptual not-applicable entry |
 | `artifact_sha256` | Hash of the current transformed artifact, including recorded excluded-copy hashes where available |
 | `github_artifact_status` | `not_bundled` for experimental artifacts; catalog presence does not mean payload presence |
-| `argus_archive_release_status` | `draft_doi_reserved` records the DOI reservation at catalog preparation; consult the record page for current publication status |
-| `dataset_record_doi` | Reserved Argus data DOI `10.5281/zenodo.24704953`; distinct from upstream dataset DOIs |
+| `argus_archive_release_status` | `reserved_at_preparation` records the DOI reservation at catalog preparation; consult the record page for current publication status |
+| `dataset_record_doi` | Shared Argus code-and-data DOI `10.5281/zenodo.24685179`, reserved at preparation; distinct from upstream dataset DOIs |
 | `dataset_record_url` | Zenodo record page that becomes publicly accessible on publication; not a direct artifact download |
 | `artifact_download_url` | Intentionally empty until an actual artifact download has been verified |
 | `source_record_ids` | Semicolon-separated exact-path matches to `data_sources.csv`; blank if no direct source-record match exists |

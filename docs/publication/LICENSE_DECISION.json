@@ -11,8 +11,9 @@
   "blanket_data_license_assigned": false,
   "repository_visibility": "public",
   "software_doi": "10.5281/zenodo.24685179",
-  "software_doi_status": "reserved_not_published",
+  "software_doi_status": "reserved_at_license_decision",
   "public_release_performed_by_license_decision": false,
   "repository_url": "https://github.com/cs-ai4sci/Argus-audit",
-  "public_repository_authorization": "The project owner authorized a new public repository containing the final files without earlier development history."
+  "public_repository_authorization": "The project owner authorized a new public repository containing the final files without earlier development history.",
+  "archive_scope": "One Zenodo record for the fixed source snapshot, selected paper data, and unified README; existing license scopes remain unchanged."
 }

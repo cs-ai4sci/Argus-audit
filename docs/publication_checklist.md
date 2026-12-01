@@ -10,7 +10,8 @@ Completed on 2026-11-30:
 
 Prepared for the public source repository on 2026-12-01:
 - Final source snapshot at https://github.com/cs-ai4sci/Argus-audit, without earlier
-  development history. Software and selected-data Zenodo records remain separate drafts.
+  development history. The fixed software snapshot and selected data share one
+  Zenodo record, DOI `10.5281/zenodo.24685179`, reserved at preparation.
 
 Approved and applied on 2026-12-01:
 - GPL-3.0-only for original Argus software, including original code examples.
@@ -26,10 +27,10 @@ Remaining owner/publication actions:
 - Publish only the selected companion-data package, retaining the 93 registered exclusions.
   Do not substitute the complete local archive. The acquisition-only route preserves upstream
   links and hashes without redistributing unconfirmed payloads.
-- Complete the existing unpublished Zenodo records using the approved license notices
-  and selected release scope.
-  Fill in verified public URLs and the published version DOI when available. A draft URL
-  is not a public archive identifier.
+- Use one Zenodo record for `Argus-source-code.zip`, `Argus-paper-data.zip`, and
+  a unified `README.md`, preserving the approved license notices and selected scope.
+  Check the record for current status and verify public file URLs after publication.
+  A draft URL is not a public archive identifier.
 - Apply the separately documented manuscript corrections and retain reproducibility limitations.
 
 The licensing review is not evidence of full retraining or a clean-environment install.

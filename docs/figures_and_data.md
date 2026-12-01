@@ -4,14 +4,15 @@ This checklist covers main Figures 1-4 and Supplementary Figures S1-S4, using th
 figure mapping recorded for the manuscript and Supplementary Information dated
 2026-11-30. The GitHub source package contains this checklist and the synthetic
 example, but does not contain the experimental data archive or figure PDFs.
-The selected companion archive,
-`Argus-paper-data.zip`, has reserved data DOI
-[10.5281/zenodo.24704953](https://doi.org/10.5281/zenodo.24704953). Its
-[Zenodo record page](https://zenodo.org/records/24704953) becomes publicly
-accessible on publication; consult it for current publication status and file
-access. The reserved identifier does not itself establish a verified download.
-The distinct software DOI `10.5281/zenodo.24685179` is reserved for the software
-record. See [data access](data_access.md) before attempting retrieval.
+The selected companion archive `Argus-paper-data.zip` shares one Zenodo record
+with the fixed source snapshot:
+[10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179).
+This DOI was reserved at package preparation. Consult the
+[record page](https://zenodo.org/records/24685179) for current publication status
+and access to its source ZIP, data ZIP, and unified README. The data ZIP's
+[file URL](https://zenodo.org/records/24685179/files/Argus-paper-data.zip?download=1)
+becomes public after publication; the identifier alone is not a verified download.
+See [data access](data_access.md) before attempting retrieval.
 
 All artifact paths below are relative to that companion archive, not this source
 repository. An upstream dataset link identifies the source of measurements; it

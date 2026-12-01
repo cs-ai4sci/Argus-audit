@@ -11,15 +11,17 @@ Preparation date: 2026-12-01.
 - Third-party notices and license texts retained without blanket data relicensing.
 - Final source snapshot for https://github.com/cs-ai4sci/Argus-audit, without earlier
   development history.
-- Software draft at https://zenodo.org/uploads/24685179 with reserved DOI
-  10.5281/zenodo.24685179; reservation is not publication.
+- Unified code-and-data record at https://zenodo.org/records/24685179 with DOI
+  10.5281/zenodo.24685179, reserved at preparation; reservation is not publication.
+- One record containing `Argus-source-code.zip`, `Argus-paper-data.zip`, and a unified
+  `README.md`; resource type Software, with the mixed content described explicitly.
 
 See ../../LICENSE_STATUS.md and LICENSE_DECISION.json for the effective grants.
 
 ## Before public publication and manuscript submission
 
 1. Preserve anonymous attribution and third-party credits in the source repository
-   and both Zenodo records.
+   and the unified Zenodo record.
 2. Use only the reviewed source/test-data scope and selected companion archive.
    Keep all 93 registered exclusions explicit. The full research archive is not
    cleared for blanket public redistribution.
@@ -28,9 +30,10 @@ See ../../LICENSE_STATUS.md and LICENSE_DECISION.json for the effective grants.
    numerical reproduction of the paper.
 4. Fix the exact GitHub revision, export its bytes, and verify the uploaded
    replacement ZIP against its checksum. Archive the submitted software version
-   and test data; preserve the mixed-license notices in both records.
-5. Verify actual record identifiers, reserved DOIs, version, scope, and file links
-   in the saved Zenodo drafts. Publication is a distinct step.
+   and test data; preserve the mixed-license notices in the combined record.
+5. Verify the shared DOI, version, scope, and all three file links in the saved
+   Zenodo draft. Remove obsolete cross-record relations; the combined record must
+   not link to itself as a companion. Publication is a distinct step.
 6. After publication, verify the public software/data download URLs without
    relying on authenticated access. Update the manuscript's Availability and
    implementation statement to the real identifiers and documented limitations.

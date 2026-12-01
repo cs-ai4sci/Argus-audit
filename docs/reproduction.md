@@ -2,11 +2,14 @@
 
 Run commands from the source repository root. Keep archived observations read-only and write
 new results to separate directories. The source package contains the synthetic example but
-no companion result/data archive. The selected companion archive has reserved data DOI
-[10.5281/zenodo.24704953](https://doi.org/10.5281/zenodo.24704953). Its
-[Zenodo record page](https://zenodo.org/records/24704953) becomes publicly accessible
-on publication; consult it for current publication status and file access. A reserved
-DOI alone does not establish a published or verified download.
+no companion result/data archive. The selected companion `Argus-paper-data.zip`
+and fixed source ZIP share [Zenodo DOI 10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179).
+This DOI was reserved at package preparation. Consult the
+[record page](https://zenodo.org/records/24685179) for current publication status
+and file access. The data ZIP's
+[file URL](https://zenodo.org/records/24685179/files/Argus-paper-data.zip?download=1)
+becomes public after publication. Neither the reserved identifier nor the planned
+file URL alone establishes a verified public download.
 
 Use the [figure checklist](figures_and_data.md) and [data access guide](data_access.md)
 to identify the relevant upstream sources, selected-archive files and deliberate omissions

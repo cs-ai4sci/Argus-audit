@@ -2,12 +2,13 @@
 
 The separately prepared `archive/` is a reduced selection, not the complete private archive.
 It is prepared as `Argus-paper-data.zip` and is not included in this source-only GitHub
-package. Its reserved data DOI is
-[10.5281/zenodo.24704953](https://doi.org/10.5281/zenodo.24704953). The
-[Zenodo record page](https://zenodo.org/records/24704953) becomes publicly accessible
-on publication; consult it for current publication status and file access. DOI
-reservation does not establish a published or verified download. The distinct
-reserved software DOI 10.5281/zenodo.24685179 identifies the software record only.
+package. The fixed source ZIP, selected data ZIP, and unified README share one
+[Zenodo record](https://zenodo.org/records/24685179) with DOI
+[10.5281/zenodo.24685179](https://doi.org/10.5281/zenodo.24685179), reserved at
+package preparation. Consult that record for current publication status and
+file access. The data ZIP's
+[file URL](https://zenodo.org/records/24685179/files/Argus-paper-data.zip?download=1)
+becomes public after publication; a reserved DOI is not a verified public download.
 Its manifests cover only present payloads; `EXCLUDED_ASSETS.csv` identifies every deliberate omission.
 The generic `verify_release.py` expects the complete archive and will not pass against this selection.
 

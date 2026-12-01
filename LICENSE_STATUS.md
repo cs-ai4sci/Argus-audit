@@ -42,5 +42,6 @@ The original proposal and component review are retained as dated historical
 records under docs/publication/. Their original pending-approval statements are
 superseded for the original contributions by this decision, recorded in
 [LICENSE_DECISION.json](docs/publication/LICENSE_DECISION.json). The decision does
-not register a DOI or publish a Zenodo record. The Zenodo records remain
-drafts until explicitly published.
+not register a DOI or publish a Zenodo record. The unified code-and-data record
+uses DOI `10.5281/zenodo.24685179`, reserved at preparation; consult its landing
+page for current publication status.
