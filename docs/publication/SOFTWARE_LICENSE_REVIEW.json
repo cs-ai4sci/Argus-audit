@@ -1,0 +1,167 @@
+{
+  "review_date": "2026-11-30",
+  "author_license_candidate": "GPL-3.0-only",
+  "candidate_approved": false,
+  "components": [
+    {
+      "component": "DLKcat original",
+      "declared_license": "GPL-3.0",
+      "basis": "Preserved complete upstream GPL version 3 LICENSE.md, matching two local copies; official repository exposes LICENSE.md but license page retrieval failed.",
+      "upstream_url": "https://github.com/SysBioChalmers/DLKcat",
+      "web_ref": "turn699408660view0",
+      "included_code": [
+        "github/data/raw/dlkcat/github/DLKcat/DeeplearningApproach/Code/model/run_model.py",
+        "github/data/raw/dlkcat/github/DLKcat/DeeplearningApproach/Code/model/preprocess_all.py",
+        "archive/data/raw/_shared/dlkcat/github/DLKcat/DeeplearningApproach/Code/model/run_model.py"
+      ],
+      "action": "Preserve LE YUAN authorship/date headers and GPL text; include archive-local GPL copy and notices; GPL obligations also apply to modified/combined covered code."
+    },
+    {
+      "component": "CatPred",
+      "declared_license": "MIT",
+      "basis": "Official root LICENSE and local LICENSE / LICENSE.txt.",
+      "upstream_url": "https://github.com/maranasgroup/CatPred/blob/main/LICENSE",
+      "web_ref": "turn601295235view1",
+      "copyright": [
+        "Copyright (c) 2024 Veda Sheersh Boorla",
+        "Copyright (c) 2024 Veda Sheersh Boorla, Costas D Maranas"
+      ],
+      "action": "Keep both supplied MIT notices; do not assume MIT overrides GPL rights in external DLKcat-derived files."
+    },
+    {
+      "component": "CatPred DLKcat adapter",
+      "declared_license": "GPL-3.0 obligations for identifiable DLKcat portions plus retained CatPred MIT notice",
+      "basis": "Six preprocessing function ASTs are identical to original DLKcat; LE YUAN header preserved.",
+      "upstream_url": "https://github.com/maranasgroup/CatPred",
+      "included_code": [
+        "github/experiments/cluster_unseen_prediction/upstream_catpred_dlkcat/preprocess_all.py",
+        "github/experiments/cluster_unseen_prediction/upstream_catpred_dlkcat/run_model_mpi.py"
+      ],
+      "action": "Add GPL text and provenance notice alongside existing MIT; mark actual Argus changes with date. Do not represent entire folder as MIT-only."
+    },
+    {
+      "component": "UniKP",
+      "declared_license": "GPL-3.0",
+      "basis": "Official README License section explicitly GNU General Public License version 3; no standalone LICENSE is listed.",
+      "upstream_url": "https://github.com/Luo-SynBioLab/UniKP#license",
+      "web_ref": "turn699408660view4",
+      "included_code": [
+        "archive/data/raw/_shared/unikp/github/UniKP/UniKP_kcat.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/UniKP_Km.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/UniKP_kcat_Km.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_pH.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_pH_s2.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_temperature.py",
+        "archive/data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_temperature_s2.py"
+      ],
+      "action": "Attach unmodified GPLv3 text and source/author attribution to seven archived source files. Do not extend this software declaration to data without dataset evidence."
+    },
+    {
+      "component": "CataPro",
+      "declared_license": "MIT",
+      "basis": "Official source LICENSE, current master.",
+      "upstream_url": "https://github.com/zchwang/CataPro/blob/master/LICENSE",
+      "web_ref": "turn946911596view1",
+      "copyright": [
+        "Copyright (c) 2024 zchwang"
+      ],
+      "included_code": [],
+      "action": "The Argus runner imports externally supplied author_model and cache modules; full author modules are absent. Retain MIT notice if adding those modules; model/data licenses require artifact-specific review."
+    },
+    {
+      "component": "MPEK",
+      "declared_license": "MIT at current master; historical pinned commit not verified",
+      "basis": "Official source LICENSE.txt, current master. Pinned79da9945a6583f704d21368e3ea64c2605f573e9 URL fetch failed.",
+      "upstream_url": "https://github.com/kotori-y/mpek/blob/master/LICENSE.txt",
+      "web_ref": "turn918866711view3",
+      "copyright": [
+        "Copyright (c) 2023 Kotori Yang"
+      ],
+      "included_code": [],
+      "action": "The Argus runner imports external MTLKcatKM/Mole_BERT modules, not bundled full MPEK source. Do not apply MPEK software MIT to journal supplements or all model assets."
+    }
+  ],
+  "archived_code_source_rows": [
+    {
+      "source_id": "dlkcat",
+      "source_version": "current locally preserved upstream source; exact upstream commit pending",
+      "archive_path": "data/raw/_shared/dlkcat/github/DLKcat/DeeplearningApproach/Code/model/run_model.py",
+      "sha256": "743082bad91a480c6df2584b57acd47084de5a437c10075b78763871fc66fbba",
+      "url_or_doi": "https://github.com/SysBioChalmers/DLKcat",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "resolved_by_preprocessing_code_and_shared_benchmark_audits_spec",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/UniKP_kcat.py",
+      "sha256": "93cd51e83f09a6703dceb47cf6ac1d845c63712b1401b0d9fdca1c67111f2eee",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/UniKP_Km.py",
+      "sha256": "6a960f95fac50c2b194fd8dceaf50e1f7929e90fa5df84ef166607150514fc2e",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/UniKP_kcat_Km.py",
+      "sha256": "097c01dcfdd08b3e750134164bc859caefa14a0ab1afac469b29a198a09ab222",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_pH.py",
+      "sha256": "a31137efc8cc39890caf1af0ff694d62e850e2d1a656f98ea173b532e7890ff9",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_pH_s2.py",
+      "sha256": "4811d8fc3e8b7a11c4a55fde56a94b330a67437d43806534f91e7ada36d31ef0",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_temperature.py",
+      "sha256": "454506be891c695b81881ee433ba497d7dc916f6043392cf409243e0ba95c7fd",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    },
+    {
+      "source_id": "unikp",
+      "source_version": "local upstream snapshot",
+      "archive_path": "data/raw/_shared/unikp/github/UniKP/Enviroment factors/UniKP_temperature_s2.py",
+      "sha256": "a634f8905fa41e5d58d01f3300a0e36d290140c3b010a0b5a7905f133e8d9a9b",
+      "url_or_doi": "https://github.com/Luo-SynBioLab/UniKP",
+      "license_or_terms": "pending_review; no blanket redistribution license assigned",
+      "provenance_status": "protocol_evidence",
+      "source_url_scope": "upstream_code_repository; exact data download version may remain pending"
+    }
+  ],
+  "historical_record_notice": "Review reflects 2026-11-30 evidence. Original-contribution proposal subsequently approved and applied on 2026-12-01; see LICENSE_DECISION.json. Source-specific pending conditions remain unchanged."
+}

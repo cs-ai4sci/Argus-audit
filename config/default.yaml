@@ -1,0 +1,61 @@
+# Argus Default Configuration
+
+llm:
+  provider: mock                   # anthropic | openai | deepseek | mock
+  api_key: ""                      # Set via environment-specific config; do not commit secrets.
+  base_url: "https://api.deepseek.com/anthropic"
+  models:
+    reasoning: deepseek-chat       # Schema, Entity, Risk agents
+    coding: deepseek-chat           # Repair, Evidence agents
+    review: deepseek-chat           # Verification agent
+    vision: deepseek-chat           # Figure/chart analysis
+  temperature: 0.1
+  max_tokens: 4096
+  timeout: 120
+
+audit:
+  # Sequence similarity thresholds
+  sequence_identity_threshold: 0.70
+  sequence_coverage_threshold: 0.80
+
+  # Entity canonicalization
+  enable_sequence_clustering: true
+  enable_reaction_normalization: true
+  enable_substrate_normalization: true
+
+  # Audit tree search
+  max_parallel_nodes: 8
+  max_tree_depth: 5
+  nodes_per_stage: 30
+  best_first_exploration_ratio: 0.3   # p_buggy → prioritize uncertain nodes
+
+  # Evidence verification
+  verification_ensemble_size: 3       # number of parallel verifiers
+  majority_threshold: 0.67
+
+  # Risk scoring
+  risk_threshold_high: 0.7
+  risk_threshold_medium: 0.3
+
+  # Split repair
+  repair_strategies:
+    - sequence-cluster
+    - paper-level
+    - assay-aware
+
+domain:
+  task: enzyme_kinetic_parameter_prediction
+  entity_types:
+    - enzyme
+    - substrate
+    - reaction
+    - assay
+    - source
+
+tools:
+  uniprot:
+    base_url: https://rest.uniprot.org/uniprotkb
+  pubchem:
+    base_url: https://pubchem.ncbi.nlm.nih.gov/rest/pug
+  semanticscholar:
+    base_url: https://api.semanticscholar.org/graph/v1

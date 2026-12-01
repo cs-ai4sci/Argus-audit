@@ -1,0 +1,16 @@
+{
+  "name": "argus_downstream_evaluation_v1",
+  "dataset": "data/processed/dlkcat/dlkcat_argus.csv",
+  "target": "log10_label_value",
+  "models": ["hashed_ridge", "dlkcat", "unikp"],
+  "protocols": ["random", "sequence_disjoint", "matched_random", "multi_constraint"],
+  "split_seeds": [11, 22, 33, 44, 55],
+  "training_seeds": [101, 202, 303],
+  "reconstructed_seed": 1234,
+  "fractions": [0.8, 0.1, 0.1],
+  "multi_rules": ["exact_sequence", "exact_substrate"],
+  "matched_label_bin_width": 0.5,
+  "save_predictions": true,
+  "save_splits": true,
+  "save_checkpoints": true
+}

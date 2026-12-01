@@ -1,0 +1,7 @@
+# Preserve exact file bytes so checkout does not invalidate the SHA256 inventory.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary

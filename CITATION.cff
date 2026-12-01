@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the software title and exact version used. This anonymous edition has reserved DOI 10.5281/zenodo.24685179; the Zenodo record is not yet published."
+type: software
+title: "Argus: An Evidence-Grounded Framework for Auditing Enzyme Kinetic Parameter Prediction Benchmarks"
+version: "1.0.0.dev0"
+license: GPL-3.0-only
+doi: "10.5281/zenodo.24685179"
+repository-code: "https://github.com/cs-ai4sci/Argus-audit"
+authors:
+  - name: "Anonymous Authors"

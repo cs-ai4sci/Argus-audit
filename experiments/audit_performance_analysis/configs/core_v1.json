@@ -1,0 +1,13 @@
+{
+  "name": "argus_audit_performance_analysis_20261101_v1",
+  "prepared_dir": "outputs/downstream_evaluation/validated_20261031_v1",
+  "model_results_dir": "outputs/downstream_evaluation/reduced_core_analysis_20261101_v1/raw",
+  "protocols": ["random", "sequence_disjoint", "matched_random", "multi_constraint"],
+  "split_seeds": [11, 22, 33],
+  "training_seed": 101,
+  "boundaries": [["train", "test"], ["train", "val"], ["val", "test"]],
+  "sequence_similarity": {"enabled": false, "reason": "Optional descriptive measurement deferred: no exhaustive maximum-identity cache/batch search; 7822 unique sequences, existing global aligner is pairwise. No k-mer, clustering or approximate-hit substitution."},
+  "generalization_target": "unseen complete normalized protein AND canonical isomeric substrate identities",
+  "correlations": "Spearman descriptive only; no p-values, significance claims, regression fitting or CI",
+  "training": false
+}

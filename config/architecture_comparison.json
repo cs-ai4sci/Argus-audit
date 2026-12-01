@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "current_source_default_controls",
+  "provenance": "Documented from ARMS and ComparisonLimits in the bundled argus/core/comparison.py. This is not a recovered historical or preregistered experiment protocol.",
+  "usage": "Documentation and consistency checking only; the comparison runner obtains these defaults from its Python implementation.",
+  "arms": [
+    "single",
+    "structured_single",
+    "full_argus"
+  ],
+  "common_limits": {
+    "max_model_calls": 24,
+    "max_tool_calls": 20,
+    "max_feedback_rounds": 2,
+    "max_total_token_bound": 1000000,
+    "max_output_tokens": 1200
+  }
+}

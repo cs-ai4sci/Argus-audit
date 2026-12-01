@@ -1,0 +1,8 @@
+{
+  "execution_status": "completed",
+  "coverage_complete": false,
+  "trace_origin": "actual_pipeline_stage_execution; not per_tool_or_autonomous_agent_trace",
+  "schema_fields": 17,
+  "record_count": 403,
+  "notes": "Small deterministic execution example; incomplete coverage is expected, not evidence of a clean dataset. Numerical detector counts may differ with optional chemistry/sequence dependencies."
+}

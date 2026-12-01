@@ -1,0 +1,18 @@
+{
+  "decision_date": "2026-12-01",
+  "decision_status": "approved_and_applied",
+  "authorization_basis": "The project owner confirmed retaining the proposed licensing plan and instructed activation in the source release.",
+  "edition_attribution": "Anonymous Authors",
+  "software_license": "GPL-3.0-only",
+  "software_scope": "Original Argus software contributions; applicable GPL obligations and original third-party notices are preserved.",
+  "original_outputs_license": "CC-BY-4.0",
+  "original_outputs_scope": "Original Argus figures, aggregate analysis results, and prose/documentation; excludes third-party materials and software/code examples.",
+  "third_party_licenses_changed": false,
+  "blanket_data_license_assigned": false,
+  "repository_visibility": "public",
+  "software_doi": "10.5281/zenodo.24685179",
+  "software_doi_status": "reserved_not_published",
+  "public_release_performed_by_license_decision": false,
+  "repository_url": "https://github.com/cs-ai4sci/Argus-audit",
+  "public_repository_authorization": "The project owner authorized a new public repository containing the final files without earlier development history."
+}
