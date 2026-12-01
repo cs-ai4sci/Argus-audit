@@ -14,6 +14,12 @@ use **CC-BY-4.0** with explicit scope and third-party exceptions. See
 Maintained source repository: [cs-ai4sci/Argus-audit](https://github.com/cs-ai4sci/Argus-audit).
 This repository starts from the reviewed source snapshot; earlier development history is not included.
 
+## Graphical abstract
+
+[![Argus graphical abstract: benchmark evaluation in enzyme kinetics, covering protocol auditability, scientific dependencies, evaluation reliability, and condition-controlled construction.](docs/figures/graphical_abstract.png)](docs/figures/graphical_abstract.pdf)
+
+[Download the graphical abstract (PDF)](docs/figures/graphical_abstract.pdf).
+
 ## Quick start
 
 Use Python 3.11 or newer. Run the following commands from this directory after extracting
